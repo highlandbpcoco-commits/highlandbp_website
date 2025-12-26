@@ -183,4 +183,112 @@ export const VideoData = [
     </div>
     `,
   },
+  {
+    id: 8,
+    title:
+      "Khuyến công Bình Dương Đồng Hành Cùng Doanh Nghiệp năm 2018 part 2",
+    time: "26/12/2025",
+    slug: "khuyen-cong-binh-duong-dong-hanh-cung-doanh-nghiep-nam-2018-part-2.html",
+    imageId: "1m_1J2ABC0W5AlcgUf94ycgsIbB5clSqB",
+    content: `
+    <style>
+  .box {
+    height: 500px;
+    width: 100%;
+    background: #000;
+  }
+  .box iframe {
+    width: 100%;
+    height: 100%;
+  }
+</style>
+
+<div class="h-[1000px] w-full">
+    <div class="box">
+    <iframe src="https://www.youtube.com/embed/S-D5AgTCIOU"></iframe>
+    </div>
+    </div>
+    `,
+  },
+  {
+    id: 9,
+    title:
+      "CTY TNHH GIA ĐÌNH VIỆT NAM",
+    time: "26/12/2025",
+    slug: "cty-tnhh-gia-dinh-viet-nam.html",
+    imageId: "1uOnWktglC-MWdUeZ72X6usEIGZ5C1zjK",
+    content: `
+    <style>
+  .box {
+    height: 500px;
+    width: 100%;
+    background: #000;
+  }
+  .box iframe {
+    width: 100%;
+    height: 100%;
+  }
+</style>
+
+<div class="h-[1000px] w-full">
+    <div class="box">
+    <iframe src="https://www.youtube.com/embed/jYFEf9SyC94"></iframe>
+    </div>
+    </div>
+    `,
+  },
+  {
+    id: 10,
+    title:
+      "TƯỞNG NIỆM MR OSAMA",
+    time: "26/12/2025",
+    slug: "tuong-niem-mr-osama.html",
+    imageId: "1ZAlswPedd-MXBZben756la8uMJ-oYEXH",
+    content: `
+    <style>
+  .box {
+    height: 500px;
+    width: 100%;
+    background: #000;
+  }
+  .box iframe {
+    width: 100%;
+    height: 100%;
+  }
+</style>
+
+<div class="h-[1000px] w-full">
+    <div class="box">
+    <iframe src="https://www.youtube.com/embed/11Gfrs7CLDM"></iframe>
+    </div>
+    </div>
+    `,
+  },
+  {
+    id: 11,
+    title:
+      "ƯỚC MƠ KINH DOANH CÙNG BẢN LĨNH, KIÊN ĐỊNH | KHOẢNH KHẮC CUỘC ĐỜI ",
+    time: "26/12/2025",
+    slug: "uoc-mo-kinh-doanh-cung-ban-linh-kien-dinh-khoanh-khac-cuoc-doi.html",
+    imageId: "1sH3S9KD6kVAXax7iPI0cknXTQZF0Ox3d",
+    content: `
+    <style>
+  .box {
+    height: 500px;
+    width: 100%;
+    background: #000;
+  }
+  .box iframe {
+    width: 100%;
+    height: 100%;
+  }
+</style>
+
+<div class="h-[1000px] w-full">
+    <div class="box">
+    <iframe src="https://www.youtube.com/embed/2LH98Bs2qOY"></iframe>
+    </div>
+    </div>
+    `,
+  },
 ];

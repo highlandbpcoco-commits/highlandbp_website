@@ -659,5 +659,111 @@ export const NewsData = [
 
 
     `,
+  },{
+    id: 10,
+    title: "Công ty TNHH XNK Gia đình Việt Nam: Thêm một dự án “Vì cuộc sống xanh” thành công",
+    time: " 26/12/2025",
+    mainImage: "17SBCGbb46PH8vXQ-HUwOY2KNY6Du4RCh",
+    slug: "cong-ty-tnhh-xnk-gia-dinh-viet-nam-them-mot-du-an-vi-cuoc-song-xanh-thanh-cong.html",
+    content: `
+
+    <div class="mt-10">
+    <h3 class="text-lg font-semibold mb-1">Vào trung tuần tháng 11-2018, Công ty TNHH XNK Gia đình Việt Nam tổ chức thành công hội nghị “Trình diễn kỹ thuật mô hình sản xuất than viên nén, than hoạt tính từ gáo dừa” và lễ ký kết biên bản nghiệm thu đề án khuyến công tại xưởng sản xuất ở ấp Kỉnh Nhượng, xã Vĩnh Hòa, huyện Phú Giáo. Đây là dự án đầu tiên có quy mô lớn được tài trợ từ quỹ khuyến công tỉnh Bình Dương. Với quy mô 28 tấn sản phẩm/năm, tổng vốn đầu tư 35 tỷ đồng. Riêng hạng mục đầu tư xây dựng nhà xưởng và dây chuyền sản xuất than viên nén, than hoạt tính từ gáo dừa có kinh phí thực hiện hơn 2,9 tỷ đồng. Trong đó kinh phí khuyến công địa phương hỗ trợ 500 triệu đồng. Và chỉ sau gần nửa năm đi vào hoạt động, công ty đã có doanh số khủng và thị trường tiêu thụ rộng lớn.</h3>
+    </div>
+
+    <figure>
+    <img src="A1" class="py-4 w-full" />
+    <figcaption class="text-center text-sm text-gray-500"> Lãnh đạo Sở Công thương, địa phương và bà Nguyễn Thị Cẩm Hằng, Giám đốc Công ty TNHH XNK Gia đình Việt, ký kết biên bản nghiệm thu đề án khuyến công hỗ trợ công ty đầu tư máy móc sản xuất than hiện đại nhất tính đến thời điểm này</figcaption>
+    </figure>
+
+    <div class="mt-10">
+    <h3 class="text-lg font-semibold mb-1"> Quyết định táo bạo</h3>
+    <p class="my-2">Bà Nguyễn Thị Cẩm Hằng, Giám đốc Công ty TNHH XNK Gia đình Việt Nam, cho biết: “Nhận thấy sản phẩm than viên nén, than hoạt tính từ gáo dừa phù hợp với tôn chỉ hoạt động “Vì cuộc sống xanh” của công ty. Đây lại là loại than tự nhiên có khả năng sinh nhiệt cực tốt và không chứa các thành phần khí độc hại tới sức khỏe con người. Đặc biệt, sản phẩm này cũng phù hợp với nhu cầu tiêu thụ ngày càng cao của thị trường trong, ngoài nước. Tuy chưa có xưởng sản xuất, công ty đã nhận được nhiều yêu cầu hợp tác, bao tiêu sản phẩm. Hơn nữa nếu sản xuất mặt hàng này, ngoài thuận lợi về thị trường, công ty còn có thuận lợi về nguồn nguyên liệu trong nước khá dồi dào, ổn định. Do Việt Nam được xếp vào top 10 thế giới về sản xuất dừa. Và gáo dừa, bấy lâu nay là phế phẩm, song lại là nguyên liệu thô tốt nhất của than hoạt tính. Bởi vì gáo dừa có độ cứng, chứa hàm lượng carbon cao, không có các thành phần bảo quản, hóa chất, nên hoàn toàn thân thiện với môi trường và an toàn cho người sử dụng. Từ chỗ khảo sát, nghiên cứu kỹ về thị trường, vùng nguyên liệu và cả đặc tính sản phẩm, công ty quyết định mạnh dạn xây dựng dự án đầu tư lắp đặt dây chuyền công nghệ hiện đại nhất sản xuất than viên nén, than hoạt tính từ gáo dừa”.</p>
+    <p class="my-2">Với những ưu việt và hiệu quả của dự án, cuối tháng 8-2018, UBND tỉnh Bình Dương đã có quyết định cấp chủ trương đầu tư cho Công ty TNHH XNK Gia đình Việt Nam được phép xây dựng nhà máy sản xuất than gáo dừa dạng viên/que nén, với công suất 28 tấn sản phẩm/ngày, tại xã Vĩnh Hòa, huyện Phú Giáo.</p>
+    
+    <br />
+    <h3 class="text-lg font-semibold mb-1">Thắng lợi bước đầu</h3>
+    <p class="my-2">Qua 8 tháng đầu tư, sản xuất, hiện nay, Công ty TNHH XNK Gia đình Việt Nam là một trong những đơn vị đầu tiên trong cả nước có quy mô sản xuất ra sản phẩm đạt chất lượng kỹ thuật với các tiêu chí khắt khe về môi trường của thị trường châu Âu. Xưởng sản xuất than gáo dừa của Công ty TNHH XNK Gia đình Việt Nam là xưởng sản xuất đầu tiên và duy nhất trên thế giới có quy mô và sản lượng 1 container/ ngày làm việc.</p>
+    <p class="my-2">Kiên trì với tôn chỉ hoạt động “Vì cuộc sống xanh”, công ty thực hiện đúng cam kết với khách hàng: Không hóa chất, thân thiện với môi trường và không có hại cho sức khỏe con người. Nhờ vậy, sau nửa năm kinh doanh, đã có tin vui về doanh số và thị trường: Doanh thu xuất khẩu tạm tính đến tháng 10-2018 là 15 tỷ đồng. Dự kiến đến hết 2018, doanh thu đạt 25 tỷ đồng.</p>
+    <p class="my-2">Đặc biệt, sản phẩm than gáo dừa của công ty rất được ưa chuộng trên thị trường, nhờ công ty thực hiện đúng như cam kết với khách hàng: Chất lượng cao và thân thiện với môi trường, ít khói, nhiệt lượng cao, tỏa đều giúp thức ăn chín từ trong ra ngoài, không có hóa chất, không mùi gây hại, an toàn cho sức khỏe, mồi lửa nhanh (chỉ tốn khoảng 1 - 3 phút), thời gian cháy lâu (75 phút cho một viên nén có thể tích 2,5cm3), tro dưới 2%, màu sáng tự nhiên, hàm lượng carbon cao đến 7.500 Kcal đáp ứng tiêu chuẩn kỹ thuật của các thị trường khó tính như châu Âu, Úc, Trung Đông. Hiện công ty đang cung ứng sản phẩm qua các thị trường các nước vùng Trung Đông: Palestine, Dubai, Jordan, Kwaite, Thổ Nhĩ Kỳ, Lebanon… Các nước châu Âu: Đức, Ukraina, Úc, Mỹ… Tuy chất lượng cao, giá thành sản phẩm lại rẻ, ước tính giá xuất tại xưởng 1.200 USD/tấn. (Than cao he 700 USD/tấn, Than xacu 800 USD/ tấn). Nên chỉ trong thời gian rất ngắn, sản phẩm của công ty đã cạnh tranh thành công với sản phẩm cùng loại của Indonesia vốn được coi là cái nôi của than gáo dừa trên thế giới, góp phần tăng nguồn thu ngân sách địa phương. Công ty cũng giải quyết việc làm cho gần 150 lao động, với mức lương bình quân 4,8 triệu đồng/người/tháng và bảo đảm chế độ cho người lao động và các phúc lợi khác theo quy định pháp luật. Từ đó tạo được sự gắn bó lâu dài giữa người lao động và công ty, tránh được rủi ro do biến động nhân sự.</p>  
+
+    <br />
+    <h3 class="text-lg font-semibold mb-1">Khẳng định thương hiệu</h3>
+    <p class="my-2">Tại hội nghị “Trình diễn kỹ thuật mô hình sản xuất than viên nén, than hoạt tính từ gáo dừa”, bà Nguyễn Thị Cẩm Hằng, Giám đốc công ty nói rõ tôn chỉ hoạt động “Vì cuộc sống xanh”của Gia đình Việt: “Công ty đã rất quan tâm đến tất cả các khâu trong quá trình sản xuất, nhằm thực hiện đúng cam kết với khách hàng: Không hóa chất, không có hại cho sức khỏe con người và thân thiện với môi trường. Công ty tập trung phát triển thị trường tiêu thụ truyền thống là vùng Trung Đông giàu có và rộng lớn. Dự án đầu tư của công ty trong khoảng 5 tháng, đã xây dựng xong nhà xưởng quy mô hơn 2.700m2, lắp ráp hoàn thiện dây chuyền sản xuất hiện đại, tiến hành sản xuất chính thức.</p>
+    <p class="my-2">Để có được bước tiến nhanh chóng như vậy, ngoài nỗ lực của công ty, còn có sự hỗ trợ, tạo điều kiện thuận lợi của UBND tỉnh, chính quyền địa phương, đặc biệt là Trung tâm Xúc tiến đầu tư thương mại và Phát triển công nghiệp (XTĐTTM & PTCN) đã hỗ trợ một phần kinh phí, giúp chúng tôi nhanh chóng hoàn thành dự án và có được những thành công ban đầu. Tôi xin thay mặt Công ty Gia đình Việt Nam xin gửi lời cảm ơn chân thành nhất đến tất cả quý lãnh đạo Sở Công thương, Trung tâm XTĐTTM & PTCN. Lãnh đạo xã Vĩnh Hòa, huyện Phú Giáo, các vị khách quý đến tham quan, đóng góp ý kiến để chúng tôi xây dựng công ty ngày càng tốt hơn. Đây là nguồn lực mạnh mẽ giúp chúng tôi không ngừng phấn đấu và phát triển”.</p>
+    <p class="my-2">Sự kiện “Trình diễn kỹ thuật mô hình sản xuất than viên nén, than hoạt tính từ gáo dừa” của Công ty TNHH XNK Gia đình Việt Nam đã tạo ra một tiếng vang lớn cho ngành khuyến công địa phương, là tiền đề cho công ty này khẳng định thương hiệu và định hướng phát triển bền vững. Hy vọng với công nghệ sản xuất hiện đại, đặc biệt là cam kết chất lượng sản phẩm và bảo vệ môi trường, trong tương lai rất gần, sản phẩm than gáo dừa thương hiệu “Cocoal” của Công ty TNHH XNK Gia đình Việt Nam sẽ được khẳng định là thương hiệu số một của thế giới về cả quy mô và chất lượng.</p> 
+    <p class="my-2"> “Với sự đồng tình và định hướng khuyến khích phát triển từ Trung ương đến địa phương, đặc biệt là sự hỗ trợ hết sức thiết thực từ chính sách khuyến công, Sở Công thương, Trung tâm XTĐTTM & PTCN luôn đồng hành và hỗ trợ tích cực cho doanh nghiệp trong việc đầu tư máy móc thiết bị mới, nâng cao năng suất, chất lượng sản phẩm, hiệu quả sử dụng nguyên liệu, nhiên liệu, giảm thiểu ô nhiễm môi trường. Đặc biệt hơn nữa, lần này Sở Công thương đã hỗ trợ công ty xây dựng mô hình trình diễn kỹ thuật sản xuất ra sản phẩm mới đầu tiên có trên địa bàn Phú Giáo, địa bàn còn nhiều khó khăn của tỉnh. Việc triển khai đề án tại đây sẽ tạo việc làm, tăng thu nhập, thực hiện phân công lại lao động xã hội, góp phần xây dựng nông thôn mới. Đặc biệt, sản phẩm mới của công ty là than viên nén, than hoạt tính làm từ gáo dừa, là sản phẩm thân thiện môi trường, không phát thải chất độc hại, phục vụ cho nhu cầu thiết yếu, có thị trường xuất khẩu rộng lớn và nhiều tiềm năng. Đây là dự án đạt được hiệu quả cao về mặt kinh tế - xã hội. Chúng tôi kỳ vọng công ty sẽ phấn đấu ghi tên Việt nam là nước số một về sản xuất than gáo dừa chất lượng cao trong tương lai. Từ đó sẽ mang về nguồn ngoại tệ lớn, đồng thời giải quyết việc làm cho lao động tại địa phương, tái chế nguồn nguyên liệu phế thải từ dừa, thành sản phẩm mang giá trị cao, phục vụ thiết thực cho người tiêu dùng, giúp công ty tham gia vào chuỗi sản xuất ra sản phẩm năng lượng sạch thân thiện với môi trường”.</p>
+    
+    <h3 class="text-lg font-semibold mb-1">(Bà NGUYỄN THANH HÀ, Phó Giám đốc Sở Công thương)</h3>
+    </div>
+
+    `,
+  },
+
+  {
+    id: 11,
+    title: "Doanh nghiệp cảm ơn Bộ Ngoại giao – ‘cây cầu’ vững chắc",
+    time: " 26/12/2025",
+    mainImage: "17SBCGbb46PH8vXQ-HUwOY2KNY6Du4RCh",
+    slug: "doanh-nghiep-cam-on-bo-ngoai-giao-cay-cau-vung-chac.html",
+    content: `
+
+    <figure>
+    <img src="A1" class="py-4 w-full" />
+    <figcaption class="text-center text-sm text-gray-500"> Phó Thủ tướng Phạm Bình Minh thăm các gian hàng chiều ngày 9/9/2019. (Ảnh: Nguyễn Hồng)</figcaption>
+    </figure>
+
+    <div class="mt-10">
+    <h2 class="text-2xl font-semibold mb-1">“Cú hích” thúc đẩy hợp tác</h2>
+    <p class="my-2">Trả lời phỏng vấn báo chí bên lề Hội nghị “Gặp mặt Đại sứ các nước Trung Đông - châu Phi năm 2019”, Thứ trưởng Bộ Ngoại giao Nguyễn Quốc Cường cho biết, Trung Đông – châu Phi là khu vực rất rộng lớn với diện tích trên 36 triệu km2 và tổng dân số lên tới 1,8 tỷ người. Mặc dù đang phải đối diện với những khó khăn, thách thức khác nhau, Trung Đông – châu Phi cũng đồng thời là khu vực có tiềm năng phát triển rất lớn, được đánh giá sẽ trở thành khu vực tạo động lực phát triển kinh tế thế giới trong những năm tới.</p>
+    <p class="my-2">Để thúc đẩy quan hệ thương mại song phương, Thứ trưởng Nguyễn Quốc Cường cho rằng hai bên cần nhiều biện pháp khác nhau nhưng quan trọng là tháo gỡ những khó khăn, rào cản, đặc biệt là vấn đề thanh toán.</p>
+    <p class="my-2">Đề cập đến một lĩnh vực thế mạnh trong hợp tác giữa hai bên là viễn thông, Thứ trưởng Nguyễn Quốc Cường cho biết, Tập đoàn Viettel đã đầu tư ở 4 nước châu Phi và nhận được sự ủng hộ tích cực, hưởng ứng nhiệt tình của Chính phủ và người dân các nước trên. Đây là điểm sáng trong quan hệ hợp tác kinh tế giữa Việt Nam và châu Phi.</p>
+    <p class="my-2">Đặc biệt, ngành nông nghiệp, theo Thứ trưởng Nguyễn Quốc Cường, là lĩnh vực hai bên đều mong muốn thúc đẩy hợp tác. Việt Nam có nhiều năm hợp tác song phương, ba bên, bốn bên với một số nước châu Phi, đặc biệt trong vấn đề sản xuất lúa gạo. Với nhiều kinh nghiệm trong lĩnh vực này, Việt Nam có thể góp phần giúp các nước châu Phi giải quyết vấn đề an ninh lương thực. Ngoài lúa gạo, Việt Nam còn xuất sang châu Phi các sản phẩm nông nghiệp khác.</p>
+    <p class="my-2">Bên lề Hội nghị, nhiều sản phẩm Việt Nam cũng được giới thiệu tại các gian hàng triển lãm để đại diện các nước khu vực Trung Đông - châu Phi hiểu thêm về các thế mạnh của Việt Nam. Thứ trưởng Nguyễn Quốc Cường mong rằng, Hội nghị “Gặp mặt Đại sứ các nước Trung Đông - châu Phi năm 2019” sẽ là một “cú hích”, thúc đẩy quan hệ hợp tác giữa hai bên ngày càng phát triển.</p>
+    </div>
+
+    <figure>
+    <img src="A2" class="py-4 w-full" />
+    <figcaption class="text-center text-sm text-gray-500">Phó Thủ tướng Phạm Bình Minh và Thứ trưởng Nguyễn Quốc Cường tham quan các gian hàng. (Ảnh: Nguyễn Hồng)</figcaption>
+    </figure>
+
+    <div class="mt-10">
+    <h2 class="text-2xl font-semibold mb-1">Sự kiện lớn cho cơ hội lớn</h2>
+    <p class="my-2">Hàng chục gian hàng triển lãm đại diện cho hàng chục nhãn hàng đã, đang và sẽ có mặt tại thị trường Trung Đông – châu Phi. Điều đặc biệt là những gian hàng này được đặt tại sảnh Nhà làm việc của Bộ Ngoại giao. Đại diện nhiều doanh nghiệp bày tỏ sự hào hứng, bởi đây là một trong những cơ hội rất lớn mà Bộ Ngoại giao mang lại, giúp họ tiếp cận gần hơn với thị trường Trung Đông – châu Phi thông qua Đại sứ, Đại sứ quán và doanh nghiệp các nước. Các doanh nghiệp cảm nhận được rất rõ sự đồng hành của Bộ Ngoại giao trong hành trình vươn xa ra thị trường quốc tế.</p>
+    <p class="my-2">Anh Lại Hữu Hải, Quản lý Câu lạc bộ kết nối nông nghiệp Việt Nam hồ hởi giới thiệu các sản phẩm được trưng bày tại triển lãm gồm những mặt hàng truyền thống của Việt Nam như bánh Trung Thu, quả sầu riêng,… Anh Hải chia sẻ, các doanh nghiệp trong Câu lạc bộ chủ yếu tiếp cận thị trường Trung Quốc, nhưng hiện nay thị trường Trung Đông – châu Phi rất tiềm năng, vì vậy, các doanh nghiệp tham gia sự kiện lần này với mong muốn có thể tiếp cận được nhiều hơn nữa tới các doanh nghiệp Trung Đông – châu Phi để quảng bá sản phẩm của mình. Đặc biệt, anh Hải cho biết, đây là lần đầu tiên các doanh nghiệp trong Câu lạc bộ trưng bày triển lãm tại Nhà làm việc Bộ Ngoại giao. Điều này khiến doanh nghiệp vô cùng hào hứng, với anh Hải vai trò cầu nối của Bộ Ngoại giao với các doanh nghiệp trong nước là một kênh mới và hiệu quả giúp doanh nghiệp tự tin hơn trong việc tiếp cận những thị trường mới, giàu tiềm năng như thị trường Trung Đông – châu Phi.</p>
+    </div>
+
+    <figure>
+    <img src="A3" class="py-4 w-full" />
+    <figcaption class="text-center text-sm text-gray-500">Đại diện Lavifood trao đổi thông tin về sản phẩm đối với khách hàng. (Ảnh: PH)</figcaption>
+    </figure>
+
+    <div class="mt-10">
+    <p class="my-2">Hào hứng chia sẻ với rất nhiều các doanh nghiệp nước ngoài đến từ Trung Đông – châu Phi tại sự kiện, bà Dương Thị Bích Diệp, Phó Tổng Giám đốc Công Ty Cổ Phần Lavifood rất vui mừng trước những hiệu ứng tích cực của sự kiện, giúp Lavifood có thể đến gần hơn với thị trường Trung Đông – châu Phi ngay giữa lòng Hà Nội. Lavifood là công ty chế biến về nông sản rau, củ quả, vì vậy, các nước Trung Đông – châu Phi là những thị trường vô cùng tiềm năng. Trước nay, Lavifood chủ yếu tập trung các thị trường khó tính như châu Âu, châu Mỹ nhưng khi được tiếp cận thông tin liên quan tới thị trường Trung Đông – châu Phi qua các kênh như Bộ Ngoại giao, Lavifood vô cùng hào hứng. Lý do chính là bởi Trung Đông bao gồm nhiều quốc gia có thu nhập cao, nhu cầu tiêu dùng lớn nhưng nông nghiệp lại không phát triển và các loại rau củ quả không đa dạng do khí hậu khắc nghiệt. Với Lavifood đây lại là cơ hội rất lớn, Lavifood tự tin vào chất lượng nông sản của Việt Nam và hệ thống công nghệ của Lavifood, đáp ứng những yêu cầu kỹ thuật của thị trường Trung Đông – châu Phi.</p>
+    <p class="my-2">Bà Diệp cho rằng những sự kiện với thông điệp ngoại giao phục vụ phát triển kinh tế này của Bộ Ngoại giao có ý nghĩa vô cùng thiết thực đối với doanh nghiệp, giúp doanh nghiệp tìm được đúng những đối tác mà doanh nghiệp mong muốn tìm kiếm chứ không dừng lại ở những vấn đề nghị sự giữa các lãnh đạo. Theo bà Diệp, thị trường Trung Đông, châu Phi từ trước tới nay đã quen với việc nhập khẩu từ vùng Địa Trung Hải và Nam Mỹ. Họ chưa nghĩa tới Việt Nam, do đó, bước đầu doanh nghiệp Việt Nam, trong đó có Lavifood muốn tiếp cận trên cơ sở không chỉ xây dựng thương hiệu của doanh nghiệp mà còn là xây dựng thương hiệu của một quốc gia. Bà Diệp nhận định, điều này chỉ có thể trở thành hiện thực khi Bộ Ngoại giao đồng hành cùng doanh nghiệp. Lavifood nói riêng và các doanh nghiệp nói chung đều mong muốn Bộ Ngoại giao sẽ có ngày càng nhiều hơn nữa các chương trình thiết thực như “Gặp mặt Đại sứ các nước Trung Đông - châu Phi năm 2019” và cùng doanh nghiệp Việt xây dựng thương hiệu quốc gia trên các thị trường lớn trên thế giới.</p>
+    <p class="my-2">Ngay khi sự kiện vừa bắt đầu, bà Nguyễn Thị Cẩm Hằng, Giám đốc Công ty Co Coal (cung cấp mặt hàng than được sản xuất từ gáo dừa) đã rất bận rộn khi phải giới thiệu sảm phẩm của mình với hàng chục Đại sứ, doanh nghiệp Trung Đông – châu Phi muốn tìm hiểu về một sản phẩm than có nhiều điểm đặc biệt này.</p>
+    <p class="my-2">Bà Hằng chia sẻ, chưa bao giờ bà nghĩ doanh nghiệp của mình có cơ hội được mở gian hàng ngay tại Nhà làm việc Bộ Ngoại giao và có thể tiếp cận được với Đại sứ các nước bạn một cách dễ dàng, thuận lợi đến như vậy. Theo bà Cẩm Hằng, Đại sứ các nước Trung Đông – châu Phi là những người có thể nắm bắt rất rõ đầu mối các doanh nghiệp nước bạn cũng như nhu cầu hợp tác của họ, từ đó doanh nghiệp Việt Nam có thể dễ dàng tiếp cận, tìm đúng đối tác của mình hơn thay vì “mò mẫn” tìm đường ở một thị trường rất rộng lớn. “Thông qua cây cầu là Bộ Ngoại giao, tôi tự tin khi đưa thương hiệu Co Coal tới bạn bè quốc tế. Tôi cảm ơn Bộ Ngoại giao vì sự tiếp sức vô cùng ý nghĩa đó. Đây là kênh mà doanh nghiệp như tôi trước nay chưa nghĩ tới và chưa có cơ hội tiếp cận nhưng mọi thứ đã thay đổi và qua bộ Ngoại giao, chúng tôi có nhiều cơ hội hơn”, bà Cẩm Hằng nói.</p>
+    </div>
+
+    <figure>
+    <img src="A4" class="py-4 w-full" />
+    <figcaption class="text-center text-sm text-gray-500">Bà Nguyễn Thị Cẩm Hằng trao đổi thông tin với một doanh nghiệp đến từ châu Phi. (Ảnh: PH)</figcaption>
+    </figure>
+
+    <div class="mt-10">
+    <p class="my-2">Bà Cẩm Hằng mong muốn sản phẩm than của mình có thể được sử dụng rộng rãi hơn ở các nước khu vực Trung Đông – châu Phi bởi phần nào đó sản phẩm của Co Coal rất phù hợp với văn hóa ở đây. Hiện tại Co Coal chưa đến được với thị trường châu Phi nhưng đã xuất khẩu được một lớn sang Iran, Iraq, Kuwait, Lebanon,…</p>
+    <p class="my-2">Bên cạnh những doanh nghiệp đã và đang tiếp cận được với thị trường Trung Đông – châu Phi, cũng có rất nhiều doanh nghiệp chưa thể tiếp cận và chưa có nhiều thông tin về thị trường này. Đến với gian hàng của anh Lê Minh Trí, Phó Giám đốc Trung tâm xúc tiến thương mại tỉnh Sóc Trăng, có rất nhiều sản phẩm là đặc sản của Sóc Trăng như bánh pía, lạp xường,… chưa có cơ hội đến với thị trường Trung Đông – châu Phi.</p>
+    <p class="my-2">Anh Minh Trí chia sẻ, các doanh nghiệp Sóc Trăng hiện nay chưa nắm bắt được nhiều thông tin về thị trường này, cũng chưa có nhiều cơ hội tiếp cận. Vì vậy, mạnh dạn có một gian hàng với đa dạng các sản phẩm đặc sản của Sóc Trăng tại sự kiện lần này, anh Trí mong muốn có cơ hội tiếp cận với các doanh nghiệp Trung Đông – châu phi, từ đó tìm ra những cơ hội hợp tác tiềm năng.</p>
+    <p class="my-2">Như vậy, có thể khẳng định rằng, với phương hướng đối ngoại: Đẩy mạnh Ngoại giao phục vụ Phát triển trong thời kỳ hội nhập quốc tế sâu rộng, Bộ Ngoại giao đã, đang và sẽ luôn là "cây cầu" vững chắc kết nối doanh nghiệp vươn xa hơn ra thị trường quốc tế.</p>
+    </div>
+    
+    <div class="mt-10"></div>
+<h2 class="text-2xl font-semibold mb-1"></h2>
+<h3 class="text-lg font-semibold mb-1"></h3>
+<span class="my-2"><span class="font-semibold"></span></span>
+<p class="my-2"></p>
+
+
+    `,
   },
 ];
