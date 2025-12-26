@@ -1,0 +1,52 @@
+"use client";
+import { useTranslations, useLocale } from "next-intl";
+import React from "react";
+
+const ProfileAndBrochure = () => {
+  const t = useTranslations("Profile");
+  const locale = useLocale();
+
+  const isVN = locale === "vn";
+
+  const profileFile = isVN
+    ? "1lunn5yNqlL0-O1-injWWabMyZIKtyCpI"
+    : "1Cigi6KmbpwfFAmZWEW8IBN5gtY_6au6I";
+  const brochureFile = isVN
+    ? "1Hzndh1Xq-K530fatkfuCQLWXL9D72tZj"
+    : "1LN5ylXUC50xXhq8RuMiDiQbMAhErI7C3";
+
+  const profileViewerUrl = `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(
+    `https://drive.google.com/uc?export=download&id=${profileFile}`
+  )}`;
+
+  const brochureViewerUrl = `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(
+    `https://drive.google.com/uc?export=download&id=${brochureFile}`
+  )}`;
+
+  return (
+    <div className="pt-10 lg:pt-20">
+      <div>
+        <h2 className="py-2 lg:py-5 text-[14px] md:text-[24px] lg:text-[34px] xl:text-[40px] font-mainB">
+          {t("DetailBROCHURE")}
+        </h2>
+        <iframe
+          src={profileViewerUrl}
+          className="w-full h-[600px] lg:h-[900px] border rounded-md"
+          loading="lazy"
+        />
+      </div>
+      <div>
+        <h2 className="py-2 mt-10 lg:py-5 text-[14px] md:text-[24px] lg:text-[34px] xl:text-[40px] font-mainB">
+          {t("DetailPROFILE")}
+        </h2>
+        <iframe
+          src={brochureViewerUrl}
+          className="w-full h-[600px] lg:h-[900px] border rounded-md"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  );
+};
+
+export default ProfileAndBrochure;
