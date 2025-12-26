@@ -132,7 +132,7 @@ const Footer = () => {
                 href={phone_help}
                 className="text-[12px] md:text-[14px] lg:text-[18px] xl:text-[20px] hover:underline"
               >
-                +84 915 430 543
+                +84 919 691 677
               </a>
             </div>
             <div className="flex items-center space-x-2">
