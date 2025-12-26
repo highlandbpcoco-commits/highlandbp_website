@@ -659,11 +659,13 @@ export const NewsData = [
 
 
     `,
-  },{
+  },
+  {
     id: 10,
-    title: "Công ty TNHH XNK Gia đình Việt Nam: Thêm một dự án “Vì cuộc sống xanh” thành công",
+    title:
+      "Công ty TNHH XNK Gia đình Việt Nam: Thêm một dự án “Vì cuộc sống xanh” thành công",
     time: " 26/12/2025",
-    mainImage: "17SBCGbb46PH8vXQ-HUwOY2KNY6Du4RCh",
+    mainImage: "1GKRrW9dgp4htuNdhbKFqhKIKp-3Vl9l2",
     slug: "cong-ty-tnhh-xnk-gia-dinh-viet-nam-them-mot-du-an-vi-cuoc-song-xanh-thanh-cong.html",
     content: `
 
@@ -672,7 +674,7 @@ export const NewsData = [
     </div>
 
     <figure>
-    <img src="A1" class="py-4 w-full" />
+    <img src="https://res.cloudinary.com/diz6a0vde/image/upload/v1766748369/News_-_10_-_%E1%BA%A2nh_1_dtovlf.jpg" class="py-4 w-full" />
     <figcaption class="text-center text-sm text-gray-500"> Lãnh đạo Sở Công thương, địa phương và bà Nguyễn Thị Cẩm Hằng, Giám đốc Công ty TNHH XNK Gia đình Việt, ký kết biên bản nghiệm thu đề án khuyến công hỗ trợ công ty đầu tư máy móc sản xuất than hiện đại nhất tính đến thời điểm này</figcaption>
     </figure>
 
@@ -704,12 +706,12 @@ export const NewsData = [
     id: 11,
     title: "Doanh nghiệp cảm ơn Bộ Ngoại giao – ‘cây cầu’ vững chắc",
     time: " 26/12/2025",
-    mainImage: "17SBCGbb46PH8vXQ-HUwOY2KNY6Du4RCh",
+    mainImage: "1_ctitt4hCrRdz8gVy7v1y-OfpZmfXPff",
     slug: "doanh-nghiep-cam-on-bo-ngoai-giao-cay-cau-vung-chac.html",
     content: `
 
     <figure>
-    <img src="A1" class="py-4 w-full" />
+    <img src="https://res.cloudinary.com/diz6a0vde/image/upload/v1766748369/News_-_11_-_%E1%BA%A2nh_1_f71gu9.jpg" class="py-4 w-full" />
     <figcaption class="text-center text-sm text-gray-500"> Phó Thủ tướng Phạm Bình Minh thăm các gian hàng chiều ngày 9/9/2019. (Ảnh: Nguyễn Hồng)</figcaption>
     </figure>
 
@@ -723,7 +725,7 @@ export const NewsData = [
     </div>
 
     <figure>
-    <img src="A2" class="py-4 w-full" />
+    <img src="https://res.cloudinary.com/diz6a0vde/image/upload/v1766748369/News_-_11_-_%E1%BA%A2nh_2_hk5ouu.jpg" class="py-4 w-full" />
     <figcaption class="text-center text-sm text-gray-500">Phó Thủ tướng Phạm Bình Minh và Thứ trưởng Nguyễn Quốc Cường tham quan các gian hàng. (Ảnh: Nguyễn Hồng)</figcaption>
     </figure>
 
@@ -734,7 +736,7 @@ export const NewsData = [
     </div>
 
     <figure>
-    <img src="A3" class="py-4 w-full" />
+    <img src="https://res.cloudinary.com/diz6a0vde/image/upload/v1766748369/News_-_11_-_%E1%BA%A2nh_3_gznqsf.jpg" class="py-4 w-full" />
     <figcaption class="text-center text-sm text-gray-500">Đại diện Lavifood trao đổi thông tin về sản phẩm đối với khách hàng. (Ảnh: PH)</figcaption>
     </figure>
 
@@ -746,7 +748,7 @@ export const NewsData = [
     </div>
 
     <figure>
-    <img src="A4" class="py-4 w-full" />
+    <img src="https://res.cloudinary.com/diz6a0vde/image/upload/v1766748369/News_-_11_-_%E1%BA%A2nh_4_mlualp.jpg" class="py-4 w-full" />
     <figcaption class="text-center text-sm text-gray-500">Bà Nguyễn Thị Cẩm Hằng trao đổi thông tin với một doanh nghiệp đến từ châu Phi. (Ảnh: PH)</figcaption>
     </figure>
 
