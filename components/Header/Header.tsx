@@ -28,7 +28,7 @@ const Header = () => {
               alt="icon_phone"
               className="w-[31px] max-md:w-[10px] max-lg:w-[15px] max-xl:w-[20px] max-2xl:w-[25px]"
             />
-            <a href="tel:+84915430543">+84 915 430 543</a>
+            <a href="tel:+849919691677">+84 919 691 677</a>
           </div>
           <div className="flex items-center space-x-2 max-md:space-x-0 max-lg:space-x-1">
             <Image
