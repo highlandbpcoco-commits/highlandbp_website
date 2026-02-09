@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import React from "react";
-import cer1 from "../../../assets/image/our/certificate/cer-image-1.png";
+import cer1 from "../../../assets/image/our/certificate/cer-image-1.jpg";
 import cer2 from "../../../assets/image/our/certificate/cer-image-2.png";
 import cer3 from "../../../assets/image/our/certificate/cer-image-3.png";
 import Image from "next/image";

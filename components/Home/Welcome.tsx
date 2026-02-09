@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Certification from "../../assets/image/home/certification.png";
+import Certification from "../../assets/image/home/certification.jpg";
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
 
