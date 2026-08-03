@@ -1,12 +1,28 @@
 import { useTranslations } from "next-intl";
 import React from "react";
-import cer1 from "../../../assets/image/our/certificate/cer-image-1.jpg";
-import cer2 from "../../../assets/image/our/certificate/cer-image-2.png";
-import cer3 from "../../../assets/image/our/certificate/cer-image-3.png";
 import Image from "next/image";
 
 const Certificate = () => {
   const t = useTranslations("Our-Cer");
+
+  const pdfs = [
+    {
+      title: "SELHEATING 2026",
+      url: "https://cdn.jsdelivr.net/gh/Golden-Cloud-Solutions/pdf-file@main/SELHEATING%202026.pdf",
+    },
+    {
+      title: "TEST REPORT BBQ 2026",
+      url: "https://cdn.jsdelivr.net/gh/Golden-Cloud-Solutions/pdf-file@main/TEST%20REPORT%20BBQ%202026.pdf",
+    },
+    {
+      title: "TEST REPORT GAO 2026",
+      url: "https://cdn.jsdelivr.net/gh/Golden-Cloud-Solutions/pdf-file@main/TEST%20REPORT%20GAO%202026.pdf",
+    },
+    {
+      title: "TEST REPORT SHISHA 2026",
+      url: "https://cdn.jsdelivr.net/gh/Golden-Cloud-Solutions/pdf-file@main/TEST%20REPORT%20SHISHA%202026.pdf",
+    },
+  ];
 
   return (
     <div>
@@ -31,27 +47,28 @@ const Certificate = () => {
           className="items-center justify-center"
         />
       </div>
-      <div className="flex flex-col lg:flex-row lg:space-x-5 items-center justify-center py-5">
-        <Image
-          src={cer1}
-          alt="cer 1"
-          className="w-[200px] md:w-[300px] lg:w-[300px] xl:w-[400px]"
-        />
-        <Image
-          src={cer2}
-          alt="cer 1"
-          className="w-[200px] md:w-[300px] lg:w-[300px] xl:w-[400px] hidden lg:block"
-        />
-        <Image
-          src={cer3}
-          alt="cer 1"
-          className="w-[200px] md:w-[300px] lg:w-[300px] xl:w-[400px] hidden lg:block"
-        />
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mt-8">
+        {pdfs.map((pdf) => (
+          <div
+            key={pdf.title}
+            className="rounded-xl border bg-white shadow hover:shadow-lg transition"
+          >
+            <iframe src={pdf.url} className="w-full h-[450px] rounded-t-xl" />
 
-        <div className="flex space-x-3 lg:hidden">
-          <Image src={cer2} alt="cer 1" className="w-[150px] md:w-[250px]" />
-          <Image src={cer3} alt="cer 1" className="w-[150px] md:w-[250px]" />
-        </div>
+            <div className="p-4">
+              <h3 className="font-semibold text-center">{pdf.title}</h3>
+
+              <a
+                href={pdf.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 block rounded-lg bg-black py-2 text-center text-white hover:bg-gray-800"
+              >
+                View Full PDF
+              </a>
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   );

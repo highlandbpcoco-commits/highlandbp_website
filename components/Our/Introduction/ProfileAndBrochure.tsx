@@ -12,15 +12,15 @@ const ProfileAndBrochure = () => {
     ? "1lunn5yNqlL0-O1-injWWabMyZIKtyCpI"
     : "1Cigi6KmbpwfFAmZWEW8IBN5gtY_6au6I";
   const brochureFile = isVN
-    ? "1Hzndh1Xq-K530fatkfuCQLWXL9D72tZj"
-    : "1LN5ylXUC50xXhq8RuMiDiQbMAhErI7C3";
+    ? "191fc5sj5OWn2RLSGfxPC3JDe0g1TFEyD"
+    : "191fc5sj5OWn2RLSGfxPC3JDe0g1TFEyD";
 
   const profileViewerUrl = `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(
-    `https://drive.google.com/uc?export=download&id=${profileFile}`
+    `https://drive.google.com/uc?export=download&id=${profileFile}`,
   )}`;
 
   const brochureViewerUrl = `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(
-    `https://drive.google.com/uc?export=download&id=${brochureFile}`
+    `https://drive.google.com/uc?export=download&id=${brochureFile}`,
   )}`;
 
   return (
