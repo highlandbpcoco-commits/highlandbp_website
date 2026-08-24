@@ -49,7 +49,7 @@ const Footer = () => {
           <div className="flex items-center space-x-2">
             <Image src={phone} alt="phone" className="w-[12px]" />
             <a href={phone_help} className="hover:underline">
-              +84 915 430 543
+              +84 919 691 677
             </a>
           </div>
           <div className="flex items-center space-x-2">
