@@ -2,7 +2,6 @@
 
 import React from "react";
 import "../../app/[locale]/news/[slug]/news.css";
-import { RecruitmentData } from "@/lib/RecruitmentData";
 
 const Recruitment = () => {
   return (
@@ -15,130 +14,184 @@ const Recruitment = () => {
         </div>
 
         <div className="blog-content pb-10">
-          <div className="mx-auto max-w-4xl">
-            <h2 className="mb-2 text-[18px] font-bold md:text-[22px]">
+          <div className="mx-auto w-full max-w-[900px] font-sans text-[12px] leading-[1.25] text-black md:text-[13px]">
+            {/* TITLE */}
+            <h2 className="mb-[2px] text-center text-[14px] font-bold uppercase leading-[1.2] md:text-[16px]">
               TUYỂN DỤNG GIÁM ĐỐC KINH DOANH XUẤT KHẨU (SALES MANAGER)
             </h2>
 
-            <div className="mb-6 space-y-1 text-[14px] leading-relaxed md:text-[16px]">
+            {/* BASIC INFORMATION */}
+            <div className="space-y-0 font-bold">
               <p>
-                <strong>Công ty:</strong> Highland Bình Phước (HLBP)
+                Công ty:{" "}
+                <span className="font-normal">Highland Bình Phước (HLBP)</span>
               </p>
+
               <p>
-                <strong>Địa điểm làm việc:</strong> Đồng Nai (khu vực trước đây
-                thuộc tỉnh Bình Phước)
+                Địa điểm làm việc:{" "}
+                <span className="font-normal">
+                  Đồng Nai (khu vực trước đây thuộc tỉnh Bình Phước)
+                </span>
               </p>
+
               <p>
-                <strong>Phụ trách:</strong> Thị trường xuất khẩu
+                Phụ trách:{" "}
+                <span className="font-normal">Thị trường xuất khẩu</span>
               </p>
+
               <p>
-                <strong>Hình thức:</strong> Toàn thời gian
+                Hình thức:{" "}
+                <span className="font-normal">
+                  Toàn thời gian Số lượng: 01-02 người
+                </span>
               </p>
+
               <p>
-                <strong>Số lượng:</strong> 01-02 người
-              </p>
-              <p>
-                <strong>Mức lương:</strong> Thỏa thuận (theo năng lực) + Thưởng
-                doanh số
+                Mức lương:{" "}
+                <span className="font-normal">
+                  Thỏa thuận (theo năng lực) + Thưởng doanh số
+                </span>
               </p>
             </div>
 
-            <hr className="my-6" />
+            <div className="my-[9px] border-t border-black/40" />
 
-            <h3 className="mb-4 text-[16px] font-bold uppercase md:text-[20px]">
-              MÔ TẢ CÔNG VIỆC
-            </h3>
+            {/* MÔ TẢ CÔNG VIỆC */}
+            <section>
+              <h3 className="mb-[7px] text-[13px] font-normal uppercase text-[#547b9d] md:text-[15px]">
+                MÔ TẢ CÔNG VIỆC
+              </h3>
 
-            <ul className="mb-8 list-disc space-y-2 pl-6 text-[14px] leading-relaxed md:text-[16px]">
-              <li>
-                Tìm kiếm, phát triển khách hàng quốc tế (nhà nhập khẩu, nhà phân
-                phối) cho các dòng sản phẩm gan gà tại các thị trường xuất khẩu
-                trọng điểm (Trung Đông, Châu Âu, Châu Á...)
-              </li>
-              <li>
-                Tư vấn, giới thiệu sản phẩm, báo giá (FOB/CIF/Ex-works...) và
-                đàm phán hợp đồng với khách hàng nước ngoài
-              </li>
-              <li>
-                Chăm sóc, duy trì quan hệ với hệ thống khách hàng xuất khẩu hiện
-                có
-              </li>
-              <li>
-                Soạn thảo, trao đổi email/tài liệu giao dịch bằng tiếng Anh với
-                đối tác quốc tế
-              </li>
-              <li>
-                Phối hợp với bộ phận Sản xuất, Đặt hàng, Logistics để đảm bảo
-                tiến độ và chứng từ xuất khẩu (Invoice, Packing List, C/O,
-                B/L...)
-              </li>
-              <li>
-                Theo dõi công nợ, thực hiện các thủ tục hợp đồng ngoại thương
-              </li>
-              <li>
-                Nghiên cứu thị trường xuất khẩu, đối thủ cạnh tranh quốc tế; đề
-                xuất chiến lược phát triển thị trường
-              </li>
-              <li>Báo cáo kết quả kinh doanh định kỳ cho Ban Giám đốc</li>
-            </ul>
+              <ul className="ml-[28px] list-disc space-y-[1px] pr-2">
+                <li className="pl-[2px]">
+                  Tìm kiếm, phát triển khách hàng quốc tế (nhà nhập khẩu, nhà
+                  phân phối) cho các dòng sản phẩm than gáo dừa tại các thị
+                  trường xuất khẩu trọng điểm (Trung Đông, Châu Âu, Châu Á...)
+                </li>
 
-            <h3 className="mb-4 text-[16px] font-bold uppercase md:text-[20px]">
-              YÊU CẦU ỨNG VIÊN
-            </h3>
+                <li className="pl-[2px]">
+                  Tư vấn, giới thiệu sản phẩm, báo giá (FOB/CIF/Ex-works...) và
+                  đàm phán hợp đồng với khách hàng nước ngoài
+                </li>
 
-            <ul className="mb-8 list-disc space-y-2 pl-6 text-[14px] leading-relaxed md:text-[16px]">
-              <li>
-                Tốt nghiệp Cao đẳng/Đại học chuyên ngành Kinh doanh Quốc tế,
-                Xuất nhập khẩu, Ngoại thương hoặc liên quan
-              </li>
-              <li>
-                <strong>Ưu tiên hàng đầu:</strong> Tiếng Anh thành thạo (giao
-                tiếp, đọc/viết email và đàm phán với đối tác nước ngoài)
-              </li>
-              <li>
-                Ưu tiên có kinh nghiệm 1-2 năm trở lên ở vị trí kinh doanh xuất
-                khẩu/sales quốc tế, đặc biệt trong lĩnh vực sản xuất, hàng nông
-                sản/nguyên liệu
-              </li>
-              <li>
-                Hiểu biết về nghiệp vụ ngoại thương (Incoterms, chứng từ xuất
-                khẩu) là lợi thế lớn
-              </li>
-              <li>Kỹ năng giao tiếp, đàm phán và chăm sóc khách hàng tốt</li>
-              <li>
-                Chủ động, chịu được áp lực doanh số, sẵn sàng đi công tác/gặp
-                đối tác quốc tế khi cần
-              </li>
-              <li>Thành thạo tin học văn phòng (Excel, Word, PowerPoint)</li>
-            </ul>
+                <li className="pl-[2px]">
+                  Chăm sóc, duy trì quan hệ với hệ thống khách hàng xuất khẩu
+                  hiện có
+                </li>
 
-            <h3 className="mb-4 text-[16px] font-bold uppercase md:text-[20px]">
-              QUYỀN LỢI
-            </h3>
+                <li className="pl-[2px]">
+                  Soạn thảo, trao đổi email/tài liệu giao dịch bằng tiếng Anh
+                  với đối tác quốc tế
+                </li>
 
-            <ul className="mb-8 list-disc space-y-2 pl-6 text-[14px] leading-relaxed md:text-[16px]">
-              <li>Lương thỏa thuận theo năng lực + thưởng theo doanh số/KPI</li>
-              <li>Được đóng BHXH, BHYT, BHTN theo quy định của pháp luật</li>
-              <li>
-                Môi trường làm việc năng động, có cơ hội phát triển cùng doanh
-                nghiệp đang mở rộng thị trường quốc tế
-              </li>
-              <li>
-                Được đào tạo về sản phẩm, quy trình sản xuất và thị trường xuất
-                khẩu
-              </li>
-            </ul>
+                <li className="pl-[2px]">
+                  Phối hợp với bộ phận Sản xuất, Xuất nhập khẩu, Logistics để
+                  đảm bảo tiến độ và chứng từ xuất khẩu (Invoice, Packing List,
+                  C/O, B/L...)
+                </li>
 
-            <h3 className="mb-4 text-[16px] font-bold uppercase md:text-[20px]">
-              HỒ SƠ ỨNG TUYỂN
-            </h3>
+                <li className="pl-[2px]">
+                  Theo dõi công nợ, thực hiện các thủ tục hợp đồng ngoại thương
+                </li>
 
-            <ul className="mb-6 list-disc space-y-2 pl-6 text-[14px] leading-relaxed md:text-[16px]">
-              <li>CV (Tiếng Việt/Tiếng Anh)</li>
-              <li>Đơn ứng tuyển ghi rõ vị trí "Sales Manager"</li>
-            </ul>
+                <li className="pl-[2px]">
+                  Nghiên cứu thị trường xuất khẩu, đối thủ cạnh tranh quốc tế;
+                  đề xuất chiến lược phát triển thị trường
+                </li>
 
-            <div className="space-y-1 text-[14px] leading-relaxed md:text-[16px]">
+                <li className="pl-[2px]">
+                  Báo cáo kết quả kinh doanh định kỳ cho Ban Giám đốc
+                </li>
+              </ul>
+            </section>
+
+            {/* YÊU CẦU */}
+            <section className="mt-[12px]">
+              <h3 className="mb-[7px] text-[13px] font-normal uppercase text-[#547b9d] md:text-[15px]">
+                YÊU CẦU ỨNG VIÊN
+              </h3>
+
+              <ul className="ml-[28px] list-disc space-y-[1px] pr-2">
+                <li className="pl-[2px]">
+                  Tốt nghiệp Cao đẳng/Đại học chuyên ngành Kinh doanh Quốc tế,
+                  Xuất nhập khẩu, Ngoại thương hoặc liên quan
+                </li>
+
+                <li className="pl-[2px]">
+                  <strong>Ưu tiên hàng đầu:</strong> Tiếng Anh thành thạo (giao
+                  tiếp, đọc/viết email và đàm phán với đối tác nước ngoài)
+                </li>
+
+                <li className="pl-[2px]">
+                  Ưu tiên có kinh nghiệm 1-2 năm trở lên ở vị trí kinh doanh
+                  xuất khẩu/sales quốc tế, đặc biệt trong lĩnh vực sản xuất,
+                  hàng nông sản/nguyên liệu
+                </li>
+
+                <li className="pl-[2px]">
+                  Hiểu biết về nghiệp vụ ngoại thương (Incoterms, chứng từ xuất
+                  khẩu) là lợi thế lớn
+                </li>
+
+                <li className="pl-[2px]">
+                  Kỹ năng giao tiếp, đàm phán và chăm sóc khách hàng tốt
+                </li>
+
+                <li className="pl-[2px]">
+                  Chủ động, chịu được áp lực doanh số, sẵn sàng đi công tác/gặp
+                  đối tác quốc tế khi cần
+                </li>
+
+                <li className="pl-[2px]">
+                  Thành thạo tin học văn phòng (Excel, Word, PowerPoint)
+                </li>
+              </ul>
+            </section>
+
+            {/* QUYỀN LỢI */}
+            <section className="mt-[12px]">
+              <h3 className="mb-[7px] text-[13px] font-normal uppercase text-[#547b9d] md:text-[15px]">
+                QUYỀN LỢI
+              </h3>
+
+              <ul className="ml-[28px] list-disc space-y-[1px] pr-2">
+                <li className="pl-[2px]">
+                  Lương thỏa thuận theo năng lực + thưởng theo doanh số/KPI
+                </li>
+
+                <li className="pl-[2px]">
+                  Được đóng BHXH, BHYT, BHTN theo quy định của pháp luật
+                </li>
+
+                <li className="pl-[2px]">
+                  Môi trường làm việc năng động, có cơ hội phát triển cùng doanh
+                  nghiệp đang mở rộng thị trường quốc tế
+                </li>
+
+                <li className="pl-[2px]">
+                  Được đào tạo về sản phẩm, quy trình sản xuất và thị trường
+                  xuất khẩu
+                </li>
+              </ul>
+            </section>
+
+            {/* HỒ SƠ */}
+            <section className="mt-[12px]">
+              <h3 className="mb-[7px] text-[13px] font-normal uppercase text-[#547b9d] md:text-[15px]">
+                HỒ SƠ ỨNG TUYỂN
+              </h3>
+
+              <ul className="ml-[28px] list-disc space-y-[1px]">
+                <li className="pl-[2px]">CV (Tiếng Việt/Tiếng Anh)</li>
+
+                <li className="pl-[2px]">
+                  Đơn ứng tuyển ghi rõ vị trí "Sales Manager"
+                </li>
+              </ul>
+            </section>
+
+            {/* CONTACT */}
+            <div className="mt-[2px] space-y-0">
               <p>
                 <strong>Nộp hồ sơ qua email:</strong>{" "}
                 <a
@@ -158,7 +211,7 @@ const Recruitment = () => {
               </p>
             </div>
 
-            <p className="mt-4 text-[13px] italic leading-relaxed md:text-[15px]">
+            <p className="mt-[1px] italic leading-[1.2]">
               Highland Bình Phước (HLBP) là nơi làm việc bình đẳng cơ hội, hoan
               nghênh mọi ứng viên phù hợp với vị trí trên.
             </p>
